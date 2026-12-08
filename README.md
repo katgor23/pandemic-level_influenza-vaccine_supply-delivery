@@ -7,8 +7,9 @@ From Reserved Supply to Early Access of Pandemic-Level Influenza Vaccine Deliver
 When pandemic influenza vaccine supply is scarce, how should procurement partners allocate the first shipments and fund delivery so countries with weaker cold chains can still reach their priority groups?
 
 ## Motivation
-I was living in Hong Kong during the 2009 H1N1 pandemic and witnessed first hand the differences in outbreak responses between Hong Kong and neighbouring countries China and Taiwan. Despite close proximity, large differences in cold supply chain, vaccine storage delivery and access affected speed of mobilising stored vaccines and accurate demand forecasting of additional vaccine orders. 
-This project analyses models of cold storage, refrigerated transport, and clinic throughput of influenza vaccines to compare advance procurement and delivery strategies in order to accurately identify where investments for future pandemic-level vaccine immunisation programs can best improve vaccine supply chain bottlenecks and allow vaccines to reach high priority populations quickly. 
+I was living in Hong Kong during the 2009 H1N1 pandemic and saw firsthand how outbreak responses differed across Hong Kong, mainland China, and Taiwan. Despite their geographic proximity, differences in cold-chain capacity, vaccine distribution, and access affected how quickly existing supplies could be deployed and how accurately demand for additional doses could be forecast.
+
+This project models cold storage, refrigerated transport, and clinic throughput to compare advance procurement and delivery strategies for pandemic influenza vaccines. It examines where investments in future immunisation programmes could ease supply-chain bottlenecks and help vaccines reach high-priority populations more quickly.
 
 ## Project Overview 
 
